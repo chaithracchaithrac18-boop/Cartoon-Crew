@@ -1,0 +1,140 @@
+*{
+    padding:0;
+    margin:0;
+    box-sizing: border-box;
+}
+body{
+    background-image:url(https://storyblok-cdn.photoroom.com/f/191576/1024x768/1ef4f48f65/03_cartoon.webp);
+    background-size:cover;
+}
+
+header{
+    height:50px;
+    width:1525px;
+    background-image: url(https://static.vecteezy.com/system/resources/previews/010/865/555/non_2x/autumn-rural-landscape-farm-fields-and-forest-trees-with-orang-blue-sky-sunset-cartoon-banner-backdrop-farm-field-harvest-scenery-of-natural-countryside-with-sunrise-for-fall-season-background-vector.jpg);
+    background-color: rgb(211, 59, 13);
+    display:flex;
+    justify-content:flex-end;
+    padding: 10px 20px;
+    align-items: center;
+    position:sticky;
+    top:0px;
+}
+nav menu{
+    display:flex;
+    gap:5px;
+    list-style: none;
+}
+menu li{
+    font-size: 1.2em;
+    padding:7px 10px;
+    transition: all 0.5s linear;
+    
+}
+menu li a{
+    color:aliceblue;
+    text-decoration: none;
+}
+.container{
+    display:flex;
+    margin-left:20px;
+    flex-wrap: wrap;
+     position:sticky;
+     justify-content: space-between;
+    
+}
+.card{
+    width:450px;
+    height:450px;
+    perspective:1000px;
+    margin-top: 100px;
+    margin-left:10px;
+    justify-content: space-between;
+}
+.card-inner{
+    width:100%;
+    height:100%;
+    position:relative;
+    transition:1s;
+    transform-style:preserve-3d;
+}
+.card:hover .card-inner{
+      transform: rotateY(180deg);
+
+}
+.front{
+    width:100%;
+    height:100%;
+    position:absolute;
+    background: rgb(12, 8, 120);
+    backface-visibility: hidden;
+    border-radius:0px 45px 0px 45px;
+
+}
+.back{
+    width:100%;
+    height:100%;
+    position:absolute;
+    background: rgb(16, 26, 173);
+    backface-visibility: hidden;
+    transform: rotateY(180deg);
+}
+.front img{
+   width:350px;
+   height:300x;
+   margin-top:10px;
+   margin-left:25px;
+   border-radius:15px 15px 15px 15px;
+}
+h1{
+    color: rgb(210, 38, 25);
+    text-shadow: 1px 1px 1px rgb(38, 14, 128);
+    margin-left:400px;
+    font-size:35px;
+    text-decoration:none;
+    font-family: Arial, Helvetica, sans-serif;
+}
+h3{
+    color: aqua;
+    text-shadow: 2px 2px 5px rgb(232, 111, 19);
+    font-family:Arial, Helvetica, sans-serif;
+    margin-left:100px;
+    font-size:25px;
+
+}
+p{
+    color:rgb(130, 169, 203);
+    font-size:20px;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    text-align: justify;
+    margin-left: 15px;
+}
+h5{
+  color: rgb(207, 221, 101);
+    text-shadow: 2px 2px 5px rgb(232, 111, 19);
+    font-family:Arial, Helvetica, sans-serif;
+    margin-top: 30px;
+    font-size:20px;
+    word-spacing:2px;
+    letter-spacing:2px;
+    text-align:justify;
+    padding: 15px;
+    line-height:40px;
+
+
+}
+h5::first-letter{
+    color: rgb(211, 6, 6);
+    font-size: 50px;
+}
+#box1{
+    color: rgb(223, 51, 232);
+    text-shadow: 1px 1px 1px rgb(225, 228, 43);
+    margin-top:20px;
+    margin-left:250px;
+    font-size:50px;
+    text-decoration:none;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+

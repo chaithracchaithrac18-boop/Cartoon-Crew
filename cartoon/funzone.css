@@ -1,0 +1,217 @@
+*{
+    padding:0;
+    margin:0;
+    box-sizing: border-box;
+}
+body{
+    background-image:url("https://image.slidesdocs.com/responsive-images/background/child-childrens-day-grassland-cartoon-powerpoint-background_93838ed523__960_540.jpg");
+    background-size:cover;;
+}
+
+header{
+    height:50px;
+    width:1525px;
+    background-image: url(https://static.vecteezy.com/system/resources/previews/010/865/555/non_2x/autumn-rural-landscape-farm-fields-and-forest-trees-with-orang-blue-sky-sunset-cartoon-banner-backdrop-farm-field-harvest-scenery-of-natural-countryside-with-sunrise-for-fall-season-background-vector.jpg);
+    background-color: rgb(13, 211, 13);
+    display:flex;
+    justify-content:flex-end;
+    padding: 10px 20px;
+    align-items: center;
+    position:sticky;
+    top:0px;
+}
+nav menu{
+    display:flex;
+    gap:5px;
+    list-style: none;
+}
+menu li{
+    font-size: 1.2em;
+    padding:7px 10px;
+    transition: all 0.5s linear;
+    
+}
+menu li a{
+    color:aliceblue;
+    text-decoration: none;
+}
+h1{
+    color: rgb(17, 37, 216);
+    text-shadow: 0.5px 0.5px 0.5px rgb(225, 228, 43);
+    margin-top:15px;
+    margin-left:200px;
+    font-size:50px;
+    text-decoration:none;
+    font-family: Arial, Helvetica, sans-serif;
+}
+@keyframes move {
+   from {
+        transform: translateY(0px);
+    } 
+
+    to {
+        transform: translateY(200px);
+    }
+}
+#box1{
+    width:150px;
+    height:150px;
+    /* background-color: rgb(86, 6, 120); */
+     animation-name:move;
+     animation-duration: 1s;
+     animation-timing-function: ease-out;
+     animation-iteration-count:infinite;
+     animation-direction:normal;
+     margin-top: 20px;
+     margin-left:50px;
+     display:flex;
+     border:5px solid rgb(27, 25, 25);
+     border-radius: 200px 200px 200px 200px;
+
+}
+.container{
+    display:flex;
+    flex-wrap: wrap;
+}
+#box2{
+    width:180px;
+    height:180px;
+    /* background-color: rgb(86, 6, 120); */
+     animation-name:move;
+     animation-duration: 1s;
+     animation-timing-function: ease-out;
+     animation-iteration-count:infinite;
+     animation-direction:reverse;
+     margin-top: 20px;
+     margin-left:50px;
+     display:flex;
+     border:5px solid rgb(31, 27, 27);
+     border-radius: 30px 40px 30px 40px;
+
+
+}
+#box3{
+    width:150px;
+    height:150px;
+    /* background-color: rgb(86, 6, 120); */
+     animation-name:move;
+     animation-duration: 1s;
+     animation-timing-function: ease-in;
+     animation-iteration-count:infinite;
+     animation-direction:normal;
+     margin-top: 50px;
+     margin-left:100px;
+     display:flex;
+      border:5px solid rgb(22, 20, 20);
+     border-radius: 200px 200px 200px 200px;
+}
+#box4{
+    width:180px;
+    height:170px;
+    /* background-color: rgb(86, 6, 120); */
+     animation-name:move;
+     animation-duration: 1s;
+     animation-timing-function: ease-in;
+     animation-iteration-count:infinite;
+     animation-direction:reverse;
+     margin-top: 50px;
+     margin-left:100px;
+     display: block;
+      border:5px solid rgb(17, 15, 15);
+     border-radius: 30px 40px 30px 40px;
+}
+#box5{
+    width:150px;
+    height:150px;
+    /* background-color: rgb(86, 6, 120); */
+     animation-name:move;
+     animation-duration: 1s;
+     animation-timing-function: ease-out;
+     animation-iteration-count:infinite;
+     animation-direction:normal;
+     margin-top: 50px;
+     margin-left:100px;
+     display: block;
+      border:5px solid rgb(33, 30, 30);
+     border-radius: 200px 200px 200px 200px;
+}
+#box6{
+    width:160px;
+    height:160px;
+    /* background-color: rgb(86, 6, 120); */
+     animation-name:move;
+     animation-duration: 1s;
+     animation-timing-function: ease-out;
+     animation-iteration-count:infinite;
+     animation-direction:reverse;
+     margin-top: 50px;
+     margin-left:100px;
+     display: block;
+      border:5px solid rgb(12, 11, 11);
+     border-radius: 30px 40px 30px 40px;
+}
+#box7{
+    width:170px;
+    height:170px;
+    /* background-color: rgb(86, 6, 120); */
+     animation-name:move;
+     animation-duration: 1s;
+     animation-timing-function: ease-out;
+     animation-iteration-count:infinite;
+     animation-direction:normal;
+     margin-top: 50px;
+     margin-left:100px;
+     display: block;
+     position:static;
+      border:5px solid rgb(18, 17, 17);
+     border-radius: 200px 200px 200px 200px;
+}
+#box8{
+    width:170px;
+    height:170px;
+    /* background-color: rgb(86, 6, 120); */
+     animation-name:move;
+     animation-duration: 1s;
+     animation-timing-function: ease-out;
+     animation-iteration-count:infinite;
+     animation-direction:reverse;
+     margin-top: 50px;
+     margin-left:100px;
+     display: block;
+     position:static;
+      border:5px solid rgb(23, 21, 21);
+     border-radius: 30px 40px 30px 40px;
+}
+#box9{
+    width:170px;
+    height:170px;
+    /* background-color: rgb(86, 6, 120); */
+     animation-name:move;
+     animation-duration: 1s;
+     animation-timing-function: ease-out;
+     animation-iteration-count:infinite;
+     animation-direction:normal;
+     margin-top: 50px;
+     margin-left:100px;
+     display: block;
+     position:static;
+      border:5px solid rgb(36, 34, 34);
+     border-radius: 200px 200px 200px 200px;
+}
+#box10{
+    width:170px;
+    height:170px;
+    /* background-color: rgb(86, 6, 120); */
+     animation-name:move;
+     animation-duration: 1s;
+     animation-timing-function: ease-out;
+     animation-iteration-count:infinite;
+     animation-direction:reverse;
+     margin-top: 50px;
+     margin-left:100px;
+     display: block;
+     position:static;
+      border:5px solid rgb(32, 31, 31);
+     border-radius: 30px 40px 30px 40px;
+     float:right;
+}
